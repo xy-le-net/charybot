@@ -14,6 +14,7 @@ architecturally, the application is written in Go using the telebot library for 
 the available **commands** are few: /start initiates the dialogue, /list displays nearby posts, /my and /all display one’s own and all records respectively, /geo and /geoset serve to configure coordinates, /georad sets the radius, and /info and /donate contain information about the project and donation details.
 
 the project, which is a credit assignment upon completion of a GoLang course in 2022, was developed **entirely by hand**, without the use of neural-network tools, which in current circumstances can be considered a rarity rather than the rule. the source code is available in a public repository, and the author invites interested parties to collaborate. further steps will apparently be connected with designing the missing functions and defining practical use scenarios, which at present remain at the stage of consideration.
+
 ---
 
 <a id="russian">ШэриБот</a> представляет собой агрегатор горизонтальной благотворительности, реализованный в виде бота для мессенджера Telegram.
